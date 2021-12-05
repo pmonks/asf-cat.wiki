@@ -1,3 +1,3 @@
 Welcome to the asf-cat wiki!
 
-Please see the [FAQ].
+Please see the [FAQ](FAQ).
